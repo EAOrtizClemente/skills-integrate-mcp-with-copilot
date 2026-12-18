@@ -149,6 +149,10 @@ section h3 {
   font-size: 16px;
 }
 
+#login-form.hidden {
+  display: none;
+}
+
 button {
   background-color: #1a237e;
   color: white;
